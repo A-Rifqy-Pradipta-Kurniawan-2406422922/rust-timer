@@ -71,11 +71,12 @@ fn main() {
     let (executor, spawner) = new_executor_and_spawner();
 
     spawner.spawn(async {
-        println!("Rifqy 2406422922: howdy!");
+        println!("Rifqy's Komputer: howdy!");
         TimerFuture::new(Duration::new(2, 0)).await;
-        println!("Rifqy 2406422922: done!");
+        println!("Rifqy's Komputer: done!");
     });
 
+    println!("Rifqy's Komputer: hey hey");
     drop(spawner);
     executor.run();
 }
